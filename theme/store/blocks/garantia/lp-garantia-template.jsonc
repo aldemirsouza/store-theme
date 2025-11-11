@@ -1,0 +1,41 @@
+{
+  "store.custom#lp-garantia-template": {
+    "blocks": ["flex-layout.row#garantia-content"]
+  },
+
+  "flex-layout.row#garantia-content": {
+    "children": [
+      "flex-layout.row#slider-full-garantia--container",
+      "flex-layout.col#text-section",
+      "slider-custom",
+      "form-custom"
+    ],
+    "props": {
+      "blockClass": "container-garantia"
+    }
+  },
+
+  "flex-layout.col#text-section": {
+    "children": ["rich-text#title", "rich-text#description"],
+    "props": {
+      "blockClass": "text-section"
+    }
+  },
+
+  "rich-text#title": {
+    "props": {
+      "text": "Garantia e Suporte",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "font": "t-heading-1",
+       "blockClass": "title-section"
+    }
+  },
+
+  "rich-text#description": {
+    "props": {
+      "text": "Compre com total confiança sabendo que a sua experiência é garantida pelos nossos pilares de Garantia e Suporte. Nossa política de Garantia é clara e abrangente, cobrindo defeitos de fabricação e assegurando que o produto adquirido atenda aos mais altos padrões de qualidade. Detalhes sobre a cobertura, prazos e procedimentos de acionamento estão disponíveis para garantir que você saiba exatamente como proceder, caso necessário. Além disso, nosso Suporte ao Cliente especializado está sempre pronto para auxiliar. Seja para tirar dúvidas sobre o funcionamento do produto, orientar sobre o uso correto ou iniciar um processo de garantia, nossa equipe oferece um atendimento rápido e humanizado. Oferecemos diversos canais de contato – chat, e-mail e telefone – para que você escolha a forma mais conveniente. Nosso objetivo é garantir que, do momento da compra ao uso contínuo, você tenha total segurança e assistência para aproveitar ao máximo seu investimento. Sua satisfação e tranquilidade são o nosso compromisso inegociável.",
+      "font": "t-paragraph"
+    }
+  }
+}
